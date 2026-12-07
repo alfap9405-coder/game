@@ -1,0 +1,6 @@
+{
+  "name": "FX Empire 3D",
+  "description": "3D Corporate Forex Trading, Stock Investment & Real-Time Multiplayer MOBA Arena.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
